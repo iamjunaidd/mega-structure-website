@@ -24,11 +24,11 @@ window.SITE_CONFIG = {
 
   /* ---------- Contact ---------- */
   /* Shown on the website exactly as typed here. */
-  phoneDisplay: "+91 XXXXX XXXXX", // TODO
+  phoneDisplay: "+91 98374 02412",
   /* Used for click-to-call. Country code + number, no spaces. */
-  phone: "+910000000000", // TODO
+  phone: "+919837402412",
   /* WhatsApp number: country code + number, digits only (no +, no spaces). */
-  whatsapp: "910000000000", // TODO
+  whatsapp: "919837402412",
   /* Leave empty ("") to hide email everywhere on the site. */
   email: "", // TODO (optional), e.g. "info@your-domain.com"
   /* Leave empty ("") to hide working hours. Example: "Mon – Sat: 9:00 AM – 7:00 PM" */
