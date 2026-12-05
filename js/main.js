@@ -147,9 +147,21 @@
     if (CFG.email) data.email = CFG.email;
     if (sameAs.length) data.sameAs = sameAs;
 
+    addJsonLd(data);
+
+    // FAQPage schema, built from the FAQ section so it always matches the page
+    const faqs = $$('.faq-item').map((item) => ({
+      '@type': 'Question',
+      name: $('summary', item).textContent.trim(),
+      acceptedAnswer: { '@type': 'Answer', text: $('p', item).textContent.trim() }
+    }));
+    if (faqs.length) addJsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs });
+  }
+
+  function addJsonLd(obj) {
     const script = document.createElement('script');
     script.type = 'application/ld+json';
-    script.textContent = JSON.stringify(data);
+    script.textContent = JSON.stringify(obj);
     document.head.appendChild(script);
   }
 

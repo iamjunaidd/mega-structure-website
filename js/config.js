@@ -87,10 +87,16 @@ window.SITE_CONFIG = {
     "Factory & Warehouse Steel Structures",
     "Industrial Machinery Fabrication",
     "Industrial Platforms & Structural Steel",
+    "Racks & Storage Systems",
     "MS Gates & Designer Gates",
     "Metal Grills & Safety Grills",
     "Rolling Shutters",
     "Steel Railings & Staircases",
+    "Steel & Iron Windows",
+    "Aluminium Doors",
+    "Pergolas & Outdoor Structures",
+    "Metal Furniture",
+    "Brass & Decorative Metal Work",
     "Custom Metal Fabrication",
     "Welding, Cutting, Fitting & Assembly",
     "Repair, Installation & Maintenance"
@@ -104,6 +110,7 @@ window.SITE_CONFIG = {
     gates:    { label: "Gates & Grills",           icon: "gate" },
     shutters: { label: "Rolling Shutters",         icon: "shutter" },
     railings: { label: "Railings & Staircases",    icon: "stairs" },
+    architectural: { label: "Windows, Pergolas & Furniture", icon: "pergola" },
     custom:   { label: "Custom Fabrication",       icon: "custom" }
   },
 
@@ -124,6 +131,9 @@ window.SITE_CONFIG = {
     { title: "Prefabricated Site Structure",   category: "prefab",   image: "assets/images/projects/prefab-structure-2.jpg", size: "wide" },
     { title: "Commercial Rolling Shutter",     category: "shutters", image: "assets/images/projects/rolling-shutter-2.jpg" },
     { title: "Steel Balcony Railing",          category: "railings", image: "assets/images/projects/railing-2.jpg" },
-    { title: "Machinery Base Fabrication",     category: "custom",   image: "assets/images/projects/custom-fabrication-2.jpg" }
+    { title: "Machinery Base Fabrication",     category: "custom",   image: "assets/images/projects/custom-fabrication-2.jpg" },
+    { title: "Steel Pergola",                  category: "architectural", image: "assets/images/projects/pergola-1.jpg", size: "wide" },
+    { title: "Steel & Iron Window",            category: "architectural", image: "assets/images/projects/steel-window-1.jpg" },
+    { title: "Metal Outdoor Furniture",        category: "architectural", image: "assets/images/projects/metal-furniture-1.jpg" }
   ]
 };

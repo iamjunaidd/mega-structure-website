@@ -371,6 +371,9 @@ a.topbar-item:hover { color: #fff; }
   fill: none; stroke: #c7ccd2; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; opacity: .8;
   transition: transform .6s var(--ease);
 }
+/* Cards already show their own title, so hide the duplicate placeholder caption there */
+.service-card .ph-label, .project .ph-label { display: none; }
+.project .ph { padding-bottom: 4.5rem; }
 .ph-label { position: relative; font-family: var(--ff-display); font-weight: 600; letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; color: var(--c-dim); }
 
 .about-grid { display: grid; gap: clamp(3rem, 6vw, 5.5rem); align-items: center; }
@@ -403,7 +406,28 @@ a.topbar-item:hover { color: #fff; }
 
 /* 9. SERVICES ------------------------------------------------------------ */
 .services { background: var(--c-bg-2); }
-.service-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 1.5rem; }
+.service-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+@media (min-width: 640px) { .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Category jump links */
+.svc-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+.svc-nav a {
+  padding: .65rem 1.15rem; border: 1px solid var(--c-line-2);
+  font-family: var(--ff-display); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .98rem;
+  color: var(--c-muted); transition: color .25s, border-color .25s, background .25s;
+}
+.svc-nav a:hover { background: var(--c-accent); border-color: var(--c-accent); color: #0d0e10; }
+@media (max-width: 600px) {
+  .svc-nav { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1.25rem; padding: 0 1.25rem .5rem; scrollbar-width: none; }
+  .svc-nav::-webkit-scrollbar { display: none; }
+  .svc-nav a { flex: none; white-space: nowrap; }
+}
+/* Service groups */
+.service-group + .service-group { margin-top: clamp(3.5rem, 6vw, 5rem); }
+.group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-bottom: 1rem; margin-bottom: 1.75rem; border-bottom: 1px solid var(--c-line); }
+.group-title { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; }
+.group-title span { color: var(--c-accent); margin-right: .7rem; }
+.group-count { color: var(--c-dim); font-family: var(--ff-display); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .9rem; white-space: nowrap; }
 .service-card {
   position: relative; display: flex; flex-direction: column;
   background: var(--c-surface); border: 1px solid var(--c-line);
@@ -427,7 +451,7 @@ a.topbar-item:hover { color: #fff; }
   box-shadow: 0 10px 25px -8px rgba(255,106,19,.6);
 }
 .service-icon .icon { width: 28px; height: 28px; stroke-width: 1.6; }
-.service-card h3 { font-size: 1.5rem; margin-bottom: .7rem; }
+.service-card h4 { font-size: 1.5rem; margin-bottom: .7rem; }
 .service-card p { color: var(--c-muted); font-size: .98rem; flex: 1; }
 .service-actions { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.1rem; border-top: 1px solid var(--c-line); }
 .service-link { display: inline-flex; align-items: center; gap: .5rem; font-family: var(--ff-display); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent); font-size: 1rem; }
@@ -444,7 +468,32 @@ a.topbar-item:hover { color: #fff; }
 .services-cta p { flex: 1 1 320px; margin: 0; color: var(--c-muted); }
 .services-cta strong { color: #fff; }
 
+/* 9b. MATERIALS ---------------------------------------------------------- */
+.materials { background: var(--c-bg); }
+.material-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--c-line); border: 1px solid var(--c-line); }
+.material { position: relative; background: var(--c-bg); padding: 2rem 1.75rem 2rem 6.5rem; min-height: 150px; transition: background .35s; }
+.material:hover { background: var(--c-surface); }
+.material h3 { font-size: 1.4rem; margin-bottom: .45rem; }
+.material p { color: var(--c-muted); font-size: .97rem; margin: 0; }
+/* Metal swatches: small brushed-metal tiles drawn in CSS */
+.swatch {
+  position: absolute; left: 1.75rem; top: 2rem; width: 54px; height: 54px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -2px 0 rgba(0,0,0,.35), 0 10px 20px -8px rgba(0,0,0,.8);
+  transition: transform .4s var(--ease);
+}
+.swatch::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 3px); }
+.material:hover .swatch { transform: rotate(-6deg) scale(1.06); }
+.sw-ms    { background: linear-gradient(135deg, #6b7178 0%, #3d4248 45%, #5c6168 70%, #2e3236 100%); }
+.sw-ss    { background: linear-gradient(135deg, #f2f4f6 0%, #b9c0c7 35%, #eef1f3 55%, #9aa2aa 100%); }
+.sw-iron  { background: linear-gradient(135deg, #3a3633 0%, #1f1d1c 45%, #4a3a30 75%, #2a2524 100%); }
+.sw-al    { background: linear-gradient(135deg, #e4e8ec 0%, #c9cfd5 40%, #f4f6f8 60%, #b4bcc4 100%); }
+.sw-brass { background: linear-gradient(135deg, #f3d17a 0%, #b8862b 40%, #e9c467 60%, #8f6519 100%); }
+.sw-mix   { background: linear-gradient(135deg, #8a5a33 0 50%, rgba(170,215,230,.55) 50% 100%), #2e3236; }
+@media (max-width: 960px) { .material-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .material-grid { grid-template-columns: 1fr; } .material { padding-left: 6rem; } }
+
 /* 10. PROJECTS & LIGHTBOX ------------------------------------------------ */
+.projects { background: var(--c-bg-2); }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
 .filter-btn {
   padding: .65rem 1.15rem; border: 1px solid var(--c-line-2);
@@ -528,7 +577,7 @@ a.topbar-item:hover { color: #fff; }
 .process::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 0%, rgba(255,106,19,.08), transparent 60%); pointer-events: none; }
 .process-steps { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
 .process-steps::before {
-  content: ""; position: absolute; top: 37px; left: 37px; right: 12%; height: 2px;
+  content: ""; position: absolute; top: 37px; left: 37px; right: calc(25% - 1.5rem); height: 2px;
   background: repeating-linear-gradient(90deg, var(--c-accent) 0 10px, transparent 10px 18px); opacity: .55;
 }
 .step { position: relative; }
@@ -551,6 +600,33 @@ a.topbar-item:hover { color: #fff; }
   .step-num { width: 64px; height: 64px; font-size: 1.5rem; margin: 0; }
   .process-steps::before { display: block; top: 0; bottom: 0; left: 31px; right: auto; width: 2px; height: auto; background: repeating-linear-gradient(180deg, var(--c-accent) 0 10px, transparent 10px 18px); }
 }
+
+/* 12b. FAQ --------------------------------------------------------------- */
+.faq { background: var(--c-bg-2); }
+.faq-grid { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); }
+@media (min-width: 1024px) {
+  .faq-grid { grid-template-columns: .8fr 1.2fr; align-items: start; }
+  .faq-intro { position: sticky; top: calc(var(--header-h) + 2rem); }
+}
+.faq-intro .section-title { margin-bottom: 1.25rem; }
+.faq-intro .btn-row { margin-top: 2rem; }
+.faq-list { border-top: 1px solid var(--c-line-2); }
+.faq-item { border-bottom: 1px solid var(--c-line-2); }
+.faq-item summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem;
+  padding: 1.4rem 0; font-family: var(--ff-display); font-weight: 700; font-size: clamp(1.15rem, 2vw, 1.35rem);
+  text-transform: uppercase; letter-spacing: .02em; line-height: 1.2; transition: color .25s;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; flex-shrink: 0; width: 36px; height: 36px; display: grid; place-items: center;
+  border: 1px solid var(--c-line-2); color: var(--c-accent); font-size: 1.4rem; font-weight: 600;
+  transition: transform .3s var(--ease), background .25s, color .25s;
+}
+.faq-item summary:hover { color: var(--c-accent); }
+.faq-item[open] summary::after { content: "−"; background: var(--c-accent); color: #0d0e10; border-color: var(--c-accent); }
+.faq-item summary:focus-visible { outline-offset: 4px; }
+.faq-item p { color: var(--c-muted); margin: 0; padding: 0 3.5rem 1.5rem 0; max-width: 70ch; }
 
 /* 13. CTA BAND ----------------------------------------------------------- */
 .cta-band { position: relative; background: var(--c-accent); color: #0d0e10; overflow: hidden; }
