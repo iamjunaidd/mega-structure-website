@@ -34,12 +34,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
 
   <!-- Flags that JS is available (enables scroll animations without hiding content for no-JS users) -->
   <script>document.documentElement.classList.add('js');</script>
-  <script src="js/config.js" defer></script>
-  <script src="js/main.js" defer></script>
+  <script src="js/config.js?v=2" defer></script>
+  <script src="js/main.js?v=2" defer></script>
   <!-- LocalBusiness structured data (JSON-LD) is generated from js/config.js by js/main.js -->
 </head>
 
@@ -102,7 +102,7 @@
       <div class="topbar-right">
         <span class="topbar-item" data-optional="hours"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span data-text="hours"></span></span>
         <a class="topbar-item" data-optional="email" data-href="mailto" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span data-text="email"></span></a>
-        <a class="topbar-item" data-href="tel" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-text="phone">+91 98374 02412</span></a>
+        <a class="topbar-item" data-href="tel" href="tel:+919837402412"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span data-text="phone">+91 98374 02412</span></a>
       </div>
     </div>
   </div>
@@ -131,15 +131,15 @@
         <div class="nav-mobile-extra">
           <a class="btn btn-primary btn-block" href="#contact">Get a Quote <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <div class="nav-mobile-row">
-            <a class="btn btn-ghost" data-href="tel" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call</a>
-            <a class="btn btn-whatsapp" data-href="whatsapp" href="#contact" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</a>
+            <a class="btn btn-ghost" data-href="tel" href="tel:+919837402412"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call</a>
+            <a class="btn btn-whatsapp" data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp</a>
           </div>
           <address class="nav-mobile-address" data-text="addressFull">Arya Nagar, Shop, Telephone Exchange Road, Near Shankar Sweet, Kashipur, Udham Singh Nagar, Uttarakhand – 244713</address>
         </div>
       </nav>
 
       <div class="header-actions">
-        <a class="header-phone" data-href="tel" href="#contact">
+        <a class="header-phone" data-href="tel" href="tel:+919837402412">
           <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
           <span><small>Call for enquiry</small><strong data-text="phone">+91 98374 02412</strong></span>
         </a>
@@ -266,7 +266,7 @@
 
           <div class="btn-row reveal">
             <a class="btn btn-primary" href="#contact">Discuss Your Project <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost" data-href="tel" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call Now</a>
+            <a class="btn btn-ghost" data-href="tel" href="tel:+919837402412"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call Now</a>
           </div>
         </div>
       </div>
@@ -304,7 +304,7 @@
               <p>Steel industrial sheds with columns, trusses, purlins and roofing, fabricated to your site measurements and requirements.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Industrial Shed Fabrication">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Industrial Shed Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Shed Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Industrial Shed Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Shed Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -320,7 +320,7 @@
               <p>Prefabricated steel structures made in our workshop and assembled on site, for faster and cleaner construction.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Prefabricated Industrial Structures">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Prefabricated Industrial Structures" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Prefabricated Industrial Structures"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Prefabricated Industrial Structures" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Prefabricated Industrial Structures"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -336,7 +336,7 @@
               <p>Structural steel frameworks for factories, warehouses, godowns and storage buildings, with extensions and modifications.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Factory &amp; Warehouse Steel Structures">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Factory &amp; Warehouse Steel Structures" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Factory and Warehouse Steel Structures"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Factory &amp; Warehouse Steel Structures" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Factory and Warehouse Steel Structures"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -352,7 +352,7 @@
               <p>Machine frames, bases, guards, stands, hoppers, chutes and other machinery-related fabrication, made to drawing or sample.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Industrial Machinery Fabrication">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Industrial Machinery Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Machinery Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Industrial Machinery Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Machinery Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -368,7 +368,7 @@
               <p>Working platforms, mezzanine floors, catwalks, ladders and structural steel frameworks for plants and factories.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Industrial Platforms &amp; Structural Steel">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Industrial Platforms &amp; Structural Steel" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Platforms and Structural Steel"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Industrial Platforms &amp; Structural Steel" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Industrial Platforms and Structural Steel"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -384,7 +384,7 @@
               <p>Strong MS gates and designer gates for factories, homes, schools and commercial premises: sliding, swing and custom designs.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="MS Gates &amp; Designer Gates">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="MS Gates &amp; Designer Gates" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about MS Gates and Designer Gates"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="MS Gates &amp; Designer Gates" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about MS Gates and Designer Gates"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -400,7 +400,7 @@
               <p>Window grills, safety grills, partition grills and enclosures, fabricated to size for security and ventilation.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Metal Grills &amp; Safety Grills">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Metal Grills &amp; Safety Grills" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Metal Grills and Safety Grills"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Metal Grills &amp; Safety Grills" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Metal Grills and Safety Grills"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -416,7 +416,7 @@
               <p>Rolling shutter fabrication and installation for shops, godowns, factories and warehouses, plus shutter repair.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Rolling Shutters">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Rolling Shutters" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Rolling Shutters"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Rolling Shutters" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Rolling Shutters"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -432,7 +432,7 @@
               <p>Steel railings, balcony railings, handrails and staircases, including industrial stairs and spiral stairs.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Steel Railings &amp; Staircases">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Steel Railings &amp; Staircases" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Steel Railings and Staircases"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Steel Railings &amp; Staircases" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Steel Railings and Staircases"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -448,7 +448,7 @@
               <p>One-off and repeat fabrication jobs made to your drawings, samples or ideas, in whatever shape and size you need.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Custom Metal Fabrication">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Custom Metal Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Custom Metal Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Custom Metal Fabrication" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Custom Metal Fabrication"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -464,7 +464,7 @@
               <p>Welding, cutting, fitting and assembly in the workshop or on site, for new builds and for modifying existing structures.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Welding, Cutting, Fitting &amp; Assembly">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Welding, Cutting, Fitting &amp; Assembly" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Welding, Cutting, Fitting and Assembly"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Welding, Cutting, Fitting &amp; Assembly" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Welding, Cutting, Fitting and Assembly"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -480,7 +480,7 @@
               <p>Installation, repair and maintenance for sheds, gates, shutters, grills, railings and other metal structures.</p>
               <div class="service-actions">
                 <a class="service-link" href="#contact" data-enquire="Repair, Installation &amp; Maintenance">Request a Quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                <a class="service-wa" href="#contact" data-href="whatsapp" data-wa-service="Repair, Installation &amp; Maintenance" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Repair, Installation and Maintenance"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+                <a class="service-wa" href="https://wa.me/919837402412" data-href="whatsapp" data-wa-service="Repair, Installation &amp; Maintenance" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp about Repair, Installation and Maintenance"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
               </div>
             </div>
           </article>
@@ -620,8 +620,8 @@
           <p>Share your requirement with us today for an industrial shed, steel structure, gate, shutter or custom job. We'll discuss it and send a project-based quotation.</p>
         </div>
         <div class="cta-actions">
-          <a class="btn btn-dark" data-href="tel" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call Now</a>
-          <a class="btn btn-whatsapp" data-href="whatsapp" href="#contact" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Us</a>
+          <a class="btn btn-dark" data-href="tel" href="tel:+919837402412"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Call Now</a>
+          <a class="btn btn-whatsapp" data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Us</a>
         </div>
       </div>
     </section>
@@ -648,13 +648,13 @@
               </div>
             </li>
             <li class="reveal">
-              <a class="contact-item" data-href="tel" href="#contact">
+              <a class="contact-item" data-href="tel" href="tel:+919837402412">
                 <span class="ci-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
                 <div><span class="ci-label">Call Us</span><span class="ci-value" data-text="phone">+91 98374 02412</span></div>
               </a>
             </li>
             <li class="reveal">
-              <a class="contact-item" data-href="whatsapp" href="#contact" target="_blank" rel="noopener">
+              <a class="contact-item" data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener">
                 <span class="ci-icon ci-wa"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
                 <div><span class="ci-label">WhatsApp</span><span class="ci-value">Chat with us on WhatsApp</span></div>
               </a>
@@ -795,8 +795,8 @@
         <h2 class="footer-title">Get In Touch</h2>
         <ul class="footer-contact">
           <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><address data-text="addressFull">Arya Nagar, Shop, Telephone Exchange Road, Near Shankar Sweet, Kashipur, Udham Singh Nagar, Uttarakhand – 244713</address></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a data-href="tel" href="#contact" data-text="phone">+91 98374 02412</a></li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><a data-href="whatsapp" href="#contact" target="_blank" rel="noopener">WhatsApp Enquiry</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a data-href="tel" href="tel:+919837402412" data-text="phone">+91 98374 02412</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><a data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener">WhatsApp Enquiry</a></li>
           <li data-optional="email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a data-href="mailto" href="#contact" data-text="email"></a></li>
         </ul>
       </div>
@@ -816,7 +816,7 @@
   </footer>
 
   <!-- ================= FLOATING ACTIONS ================= -->
-  <a class="wa-float" data-href="whatsapp" href="#contact" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <a class="wa-float" data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
     <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
     <span class="wa-tooltip" aria-hidden="true">Chat on WhatsApp</span>
   </a>
@@ -827,8 +827,8 @@
 
   <!-- Mobile quick-action bar -->
   <nav class="mobile-bar" aria-label="Quick contact">
-    <a data-href="tel" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
-    <a data-href="whatsapp" href="#contact" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+    <a data-href="tel" href="tel:+919837402412"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+    <a data-href="whatsapp" href="https://wa.me/919837402412" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
     <a class="mb-quote" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-quote"/></svg>Get Quote</a>
   </nav>
 
